@@ -1,0 +1,13 @@
+name = "RemoveEndCity"
+filename = "RemoveEndCity.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/f0BOHroC/versions/kLMmJknM/RemoveEndCity.zip"
+hash-format = "sha512"
+hash = "995d530eed4e8647fd885e078e377baa544cb43c01666788098c34ea0689d043c8d3271eb2d72967763349090ec298c5cfb9b0f3c512d8b32ef27ea05563efad"
+
+[update]
+[update.modrinth]
+mod-id = "f0BOHroC"
+version = "kLMmJknM"

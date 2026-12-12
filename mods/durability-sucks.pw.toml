@@ -1,0 +1,13 @@
+name = "Durability Sucks"
+filename = "willowmod-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zxJF1hkT/versions/L9FU0REi/willowmod-1.1.0.jar"
+hash-format = "sha512"
+hash = "bfecc2b2f9d69d90681e5dff91faa515ea96d671a76afa5e6f0a523f405894a15611e25e003c7691466389ae694ad4beac1fd7affe30613f8df5b411ea016ba8"
+
+[update]
+[update.modrinth]
+mod-id = "zxJF1hkT"
+version = "L9FU0REi"

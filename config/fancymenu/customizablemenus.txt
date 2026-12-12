@@ -1,0 +1,11 @@
+type = customizablemenus
+
+net.minecraft.client.gui.screens.TitleScreen {
+}
+
+net.mehvahdjukaar.moonlight.core.client.config.ModsTilesScreen {
+}
+
+com.quickskin.mod.client.gui.screen.PlayerSkinMenuScreen {
+}
+

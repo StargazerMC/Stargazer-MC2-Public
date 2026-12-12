@@ -1,0 +1,13 @@
+name = "Yakisugi"
+filename = "yakisugi-26.09.18-1.21-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7w59EFfI/versions/uclAntCy/yakisugi-26.09.18-1.21-neoforge.jar"
+hash-format = "sha512"
+hash = "e1c8a0070cdfc7325fc5ccd6f89564ee562b35a91c53f9be418aeebb4af85c7c1b64e5ee604d097101fd45503e20493bfbaba53f8a23eb81b333f7e3bd80964d"
+
+[update]
+[update.modrinth]
+mod-id = "7w59EFfI"
+version = "uclAntCy"

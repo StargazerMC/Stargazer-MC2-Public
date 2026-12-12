@@ -1,0 +1,13 @@
+name = "Bathymetry"
+filename = "bathymetry-1.0.5+1.21.1+neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/jn3yCCDl/versions/MVaUr2ix/bathymetry-1.0.5%2B1.21.1%2Bneoforge.jar"
+hash-format = "sha512"
+hash = "717dd0e5c00bce452bf47597f4b4982afed1b46ad83a75506c38963f966155b43cdd8560430320b374ebd68c8955876da129d577a222ab45c53077e2408ea814"
+
+[update]
+[update.modrinth]
+mod-id = "jn3yCCDl"
+version = "MVaUr2ix"

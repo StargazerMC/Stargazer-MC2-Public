@@ -1,0 +1,13 @@
+name = "AnkiNBT"
+filename = "AnkiNBT-NeoForge-mc1.21.1-2.0.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/NRoR9UxD/versions/W2cJmopg/AnkiNBT-NeoForge-mc1.21.1-2.0.0.jar"
+hash-format = "sha512"
+hash = "55d7e16f2964123b7756351c811a7efd34c2fa229cd08b89c35c1d68ff612b522a4704aeecc4d92c548905dcc5b844d8d9d85fafdc179e80b05fc88cfff9975e"
+
+[update]
+[update.modrinth]
+mod-id = "NRoR9UxD"
+version = "W2cJmopg"

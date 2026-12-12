@@ -1,0 +1,16 @@
+name = "StargazerMC-S2"
+author = "StargazerMC"
+version = "0.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "81c841c5b80053f302d1a24e58ab882ee42d37489eda4f88d934a9e024f8d7a3"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.267"
+
+[options]
+datapack-folder = "./config/openloader/packs"

@@ -1,0 +1,13 @@
+name = "miaow"
+filename = "miaow-1.1.1-neoforge-1.21-1.21.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u8TWg8mJ/versions/vKo6Q7Tu/miaow-1.1.1-neoforge-1.21-1.21.4.jar"
+hash-format = "sha512"
+hash = "fd65b0396924ea954468ff84ac4aca0febeebb6e6cc75945c61fe6e61cd322334f838bc1b9fa798efde9c2065c65699ef1fc4fc9e118aec5a5b4cdbf3fdfe7d6"
+
+[update]
+[update.modrinth]
+mod-id = "u8TWg8mJ"
+version = "vKo6Q7Tu"
