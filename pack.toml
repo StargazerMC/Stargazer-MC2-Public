@@ -1,12 +1,12 @@
 name = "StargazerMC-S2"
 author = "StargazerMC"
-version = "0.0.1"
+version = "2.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d563854f9fc5de0385da0a327fef1167875ddee84b52890c4e6d9f3e7fc005c0"
+hash = "b40c5b286e7ec59aac5d93424cbd56279e5f8e2094453694e0768cf722a15e66"
 
 [versions]
 minecraft = "1.21.1"

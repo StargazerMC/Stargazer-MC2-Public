@@ -1611,7 +1611,7 @@ element {
 
 element {
   interactable = true
-  source = Minecraft Version {"placeholder":"mcversion"}%n%Neoforge version {"placeholder":"loaderver"} ({"placeholder":"loadedmods"} Mods)%n%StargazerMC Version 2.0
+  source = Minecraft Version {"placeholder":"mcversion"}%n%Neoforge version {"placeholder":"loaderver"} ({"placeholder":"loadedmods"} Mods)%n%StargazerMC Version 2.1
   source_mode = direct
   auto_line_wrapping = true
   remove_html_breaks = true

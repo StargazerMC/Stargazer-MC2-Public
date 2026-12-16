@@ -1,0 +1,16 @@
+# Don't change this! Version used to track needed updates.
+version = 1
+lowerShield = true
+raiseHotbarPixels = 2
+perDimensionBrightness = [
+    [ "minecraft:overworld", -1 ]
+]
+limitAmbientSoundRange = true
+
+[[shields]]
+id = "minecraft:shield"
+offset = -4.0
+
+[[shields]]
+id = "ars_nouveau:enchanters_shield"
+offset = -2.0
