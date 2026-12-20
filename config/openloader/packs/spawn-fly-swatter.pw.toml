@@ -1,0 +1,13 @@
+name = "Spawn Fly Swatter"
+filename = "SpawnFlySwatter.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BWBl0g7S/versions/5GdylPt1/SpawnFlySwatter.zip"
+hash-format = "sha512"
+hash = "418e0f69007d4de82cea959a4054a79a5daf06ef98031965a33e8aaf7bfb1e54095c1a2f5fe78deb2d4340868dae9289081a70143030a06b6f2d53c16cfdca31"
+
+[update]
+[update.modrinth]
+mod-id = "BWBl0g7S"
+version = "5GdylPt1"

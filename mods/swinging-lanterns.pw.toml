@@ -1,13 +1,13 @@
 name = "Swinging Lanterns"
-filename = "swinginglanterns-neoforge-1.21.1-2.1.3.jar"
+filename = "swinginglanterns-neoforge-1.21.1-2.1.5.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/3IOcW74j/versions/Ac4BStmH/swinginglanterns-neoforge-1.21.1-2.1.3.jar"
+url = "https://cdn.modrinth.com/data/3IOcW74j/versions/oK9Ud5sL/swinginglanterns-neoforge-1.21.1-2.1.5.jar"
 hash-format = "sha512"
-hash = "8e5b6c2b4d69f0079b848cc7a9c02e7c2b824d1e34f824f6c90784db86ed1f9c4710869205c7cbd2a3e6cf01b623a885855e470050c5a8b92ae02f877d7f364b"
+hash = "9faad48f89a837d1a0b8ea7380c7208566f4e82116df23a82916534bb2b9ec6a0f1f2db05ac190be484620e9438f7546bd60c5c376b9dffda393243b3bdc7f05"
 
 [update]
 [update.modrinth]
 mod-id = "3IOcW74j"
-version = "Ac4BStmH"
+version = "oK9Ud5sL"
