@@ -660,7 +660,7 @@ hash = "5f91224ca95715a77209df351ab3c68eefb72e62c91cfce3ad9841cd429f7267"
 
 [[files]]
 file = "config/starcatcher-server.toml"
-hash = "2321f584a232ca3c64b1eb3607bae853b30ebaf3e663d3c1b89c509050928f8c"
+hash = "03a55a83dfff0c9e24731a30bcc0d53cfaaa14790ce0305a007a6b8403854354"
 
 [[files]]
 file = "config/vanillabackport-common.toml"
